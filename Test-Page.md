@@ -287,12 +287,14 @@ class Dog {
   String name;
   double weight;
   bool hungry;
-  // constructor below
+  // constructor below  
+  // shorthand would be Dog(this,name, this.weight, this.hungry);  
   Dog(String name, double weight, bool hungry) {
     this.name = name;
     this.weight = weight;
     this.hungry = hungry;
   }
+  // method below  
   void feed() {
     //if called sets hungry to false and increments weight by one
     hungry = false;
